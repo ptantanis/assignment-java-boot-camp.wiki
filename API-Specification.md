@@ -1,5 +1,5 @@
 | **Method** | **Url**                  | **Description**         | **Sample Valid Request Body** | **Sample Valid Response Body**             |
 |:----------:|--------------------------|-------------------------|-------------------------------|--------------------------------------------|
 | GET        | /api/products?name=value | Search products by name | -                             | `{products: [{id: 34234, name: "Addidas", price: 1000}]}` |
-|            |                          |                         |                               |                                            |
-|            |                          |                         |                               |                                            |
+| POST       | /api/carts           | Add a product to current user cart| `{ productId: 324, sizeId: "S" }`| -                  |
+| GET        | /api/carts           | Get all products in current user cart| -                     | `{products: [{id: 1234, size: "S", product: {id: 34234, name: "Addidas", price: 1000}}]}`                              |                               |
