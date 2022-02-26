@@ -3,3 +3,4 @@
 | GET        | /api/products?name=value | Search products by name | -                             | `{products: [{id: 34234, name: "Addidas", price: 1000}]}` |
 | POST       | /api/carts           | Add a product to current user cart| `{ productId: 324, sizeId: "S" }`| -                  |
 | GET        | /api/carts           | Get all products in current user cart| -                     | `{products: [{id: 1234, size: "S", product: {id: 34234, name: "Addidas", price: 1000}}]}`                              |                               |
+| GET        | /api/users/current/addresses | Get current user address | - | `{address: { name: "John doe", address: "1234 Mary Road", postCode: "5000", subProvince: "Bang pra", Province: "Krung thep"}}`
