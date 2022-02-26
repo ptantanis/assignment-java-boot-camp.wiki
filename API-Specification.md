@@ -1,7 +1,7 @@
 | **Method** | **Url**                  | **Description**         | **Sample Valid Request Body** | **Sample Valid Response Body**             |
 |:----------:|--------------------------|-------------------------|-------------------------------|--------------------------------------------|
-| GET        | /api/products?name=value | Search products by name | -                             | `{products: [{id: 34234, name: "Addidas", price: 1000}]}` |
-| POST       | /api/carts           | Add a product to current user cart| `{ productId: 324, sizeId: "S" }`| -                  |
-| GET        | /api/carts           | Get all products in current user cart| -                     | `{products: [{id: 1234, size: "S", product: {id: 34234, name: "Addidas", price: 1000}}]}`                              |                               |
-| GET        | /api/users/current/addresses | Get current user address | - | `{address: { name: "John doe", address: "1234 Mary Road", postCode: "5000", subProvince: "Bang pra", Province: "Krung thep"}}`
-| POST       | /api/payments/credit-card    | Pay for current user cart items | `{cardNo: "123444", name: "John doe", cvv: "123", expiration_month: 10, expiration_year: 2025}` 
+| GET        | /api/products?name=value | Search products by name | -                             | [Search product response sameple](https://github.com/ptantanis/assignment-java-boot-camp/wiki/Request-and-Response-data-sample#search-product-response) |
+| POST       | /api/carts           | Add a product to current user cart| [Add product to cart request sample](https://github.com/ptantanis/assignment-java-boot-camp/wiki/Request-and-Response-data-sample#add-product-to-cart-request)| -                  |
+| GET        | /api/carts           | Get all products in current user cart| -                     | [Get user cart items  response sample](https://github.com/ptantanis/assignment-java-boot-camp/wiki/Request-and-Response-data-sample#get-current-user-cart-items-response)                              |                               |
+| GET        | /api/users/current/addresses | Get current user address | - | [Get user address response sample](https://github.com/ptantanis/assignment-java-boot-camp/wiki/Request-and-Response-data-sample#get-current-user-address-response)
+| POST       | /api/payments/credit-card    | Pay for current user cart items | [Pay with credit card request sample](https://github.com/ptantanis/assignment-java-boot-camp/wiki/Request-and-Response-data-sample#pay-with-credit-card-request) | -
