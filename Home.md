@@ -8,7 +8,7 @@ Welcome to the assignment-java-boot-camp wiki!
 `./gradlew bootRun`
 
 ### Generate code coverage report
-`./gradlew jacocoTestReport` \
+`./gradlew jacocoTestReport`
 
 
 Report จะอยู่ที่ path `${project_root}/build/reports/jacoco/test/html/index.html`
